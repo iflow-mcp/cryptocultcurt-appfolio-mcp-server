@@ -3903,7 +3903,7 @@ async function startHttpServer() {
   const proxyRevocationUrl = process.env.OAUTH_PROXY_REVOCATION_URL;
   const proxyRegistrationUrl = process.env.OAUTH_PROXY_REGISTRATION_URL;
   const oauthIssuer = process.env.OAUTH_ISSUER;
-  const defaultScopes = "openid profile email";
+  const defaultScopes = "openid profile email offline_access";
   const oauthScopesSupported = (process.env.OAUTH_SCOPES_SUPPORTED || defaultScopes).split(/\s+/).filter(Boolean);
   const serviceDocumentationUrl = process.env.OAUTH_SERVICE_DOC_URL;
   const requestedPort = Number(process.env.HTTP_PORT || process.env.PORT || 3e3);
